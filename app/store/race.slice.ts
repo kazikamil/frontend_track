@@ -19,11 +19,11 @@ interface RaceState {
 }
 
 const initialState: RaceState = {
-  name: "BARBER race 1",
+  name: "N/A",
   vehicules:[],
   laps:0,
   lap:1,
-  vehicule:7,
+  vehicule:0,
   lapTime:0,
   oldLapTime:0,
   lapTimeGain:0,
